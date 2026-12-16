@@ -1,4 +1,4 @@
-# Optimización de rutas con grafos e IA local – Laboratorio 5 (Matemáticas Discretas II)
+# Optimización de rutas con grafos e IA local – Matemáticas Discretas II)
 
 ## Instalación
 1. Python 3.10+ (https://www.python.org/downloads/, marcar "Add Python to PATH").
