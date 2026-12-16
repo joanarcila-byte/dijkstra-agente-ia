@@ -51,7 +51,7 @@ Se usa Ollama con `qwen2.5:0.5b` (servicio en `localhost:11434`). Flujo: Python 
 ### Prueba de consistencia
 Ejecutar `python agente.py --consistencia` (12 consultas, incluidos cambios de peso). Se genera `datos/consistencia_agente.csv` con: n.º de consulta, origen, destino, ruta y costo de Python, respuesta del agente y validación. **Pegar aquí la tabla y la precisión obtenidas** con la fórmula Precisión = correctas / evaluadas × 100.
 
-Una respuesta es correcta si contiene la ruta y el costo de Python. **Interpretación (completar con lo observado):** al ser un modelo de 0.5B, se esperan errores de redacción (cambiar el formato de la ruta, omitir el costo o mezclar nodos), pero nunca de cálculo, porque el cálculo lo hace Python.
+Una respuesta es correcta si contiene la ruta y el costo de Python. **Interpretación (completar con lo observado):** al ser un modelo de 0.5B, se esperan errores de redacción (cambiar el formato de la ruta, omitir el costo o mezclar nodos), pero nunca de cálculo, porque el cálculo lo hace Python. Hubo un resultado en donde el agente agrgaba nodos de mas a la ruta que se le pedía.
 
 | | Algoritmo Python | Agente IA + Python |
 |---|---|---|
